@@ -1,0 +1,35 @@
+{
+  "name": "qualiti-ts-tests",
+  "version": "1.0.0",
+  "description": "Qualiti QA Tests in TypeScript",
+  "main": "index.ts",
+  "scripts": {
+    "test": "playwright test --project=staging",
+    "ts": "ts-node",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qualiti-ai/qa-ts-tests.git"
+  },
+  "author": "Carlos Kidman",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/qualiti-ai/qa-ts-tests/issues"
+  },
+  "homepage": "https://github.com/qualiti-ai/qa-ts-tests#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^22.9.0",
+    "dotenv": "^16.4.5",
+    "prettier": "^3.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^4.9.5"
+  },
+  "dependencies": {
+    "playwright": "^1.56.1",
+    "playwright-core": "^1.28.1",
+    "uuid": "^11.0.3"
+  }
+}
